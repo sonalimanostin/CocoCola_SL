@@ -1,0 +1,39 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="CocoCola_SL.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="GetUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://10.229.34.250:7158/api/SL/GetDataClient</Value>
+    </Setting>
+    <Setting Name="PostUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://10.229.34.250:7158/api/SL/PostDataClient</Value>
+    </Setting>
+    <Setting Name="PlcIp_1" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.219</Value>
+    </Setting>
+    <Setting Name="SystemReady_Address" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DB45.DBX1808.0</Value>
+    </Setting>
+    <Setting Name="PlcAck_Address" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DB42.DBX3.1</Value>
+    </Setting>
+    <Setting Name="ServerIp" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.250</Value>
+    </Setting>
+    <Setting Name="HeartBeat_Address" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DB45.DBX1810.1</Value>
+    </Setting>
+    <Setting Name="PlcIp_2" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.227</Value>
+    </Setting>
+    <Setting Name="PlcIp_3" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.235</Value>
+    </Setting>
+    <Setting Name="PlcIp_4" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.243</Value>
+    </Setting>
+    <Setting Name="PlcIp_5" Type="System.String" Scope="User">
+      <Value Profile="(Default)">10.229.34.251</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
